@@ -1,1 +1,1 @@
-Please consider source-wiki [source-wiki](https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor/wiki)
+Please consider reading at [source-wiki](https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor/wiki).

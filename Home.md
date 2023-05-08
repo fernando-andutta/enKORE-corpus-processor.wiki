@@ -1,1 +1,1 @@
-Welcome to the enKORE-corpus-processor wiki!
+Please consider source-wiki [source-wiki](https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor/wiki)
